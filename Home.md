@@ -4,7 +4,7 @@ Exercise 1:
 
 1- you need xampp, please install it.
 
-2- install vscode
+2- install vscode [https://code.visualstudio.com/download](https://code.visualstudio.com/download)
 
 3- install git [https://git-scm.com/downloads](https://git-scm.com/downloads)
 
